@@ -9,8 +9,8 @@ function App() {
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Change this line:
-  const weatherAPI = 'https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&units=metric&appid=79158c6cb6ceeda2f11a41fd1411104b';
-  const geoAPI = 'http://api.openweathermap.org/geo/1.0/direct?q={city-name}&limit=10&appid=79158c6cb6ceeda2f11a41fd1411104b';
+  const weatherAPI = 'https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&units=metric&appid={appid}';
+  const geoAPI = 'http://api.openweathermap.org/geo/1.0/direct?q={city-name}&limit=10&appid={appid}';
 
   const handleSearch = (value: string) => {
     setCity(value);
